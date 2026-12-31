@@ -1,0 +1,12 @@
+controle,resultat
+lignes,414
+valeurs_manquantes,0
+doublons_exacts,0
+doublons_sans_id,0
+id_en_double,0
+prix_negatifs_ou_nuls,0
+ages_negatifs,0
+distances_negatives,0
+coordonnees_hors_Taiwan,0
+coordonnees_repetees,155
+sha256,597d72fcc6c0539e6035a033ddb387db48fff3fb1f3c98fee31fe081c64a9059

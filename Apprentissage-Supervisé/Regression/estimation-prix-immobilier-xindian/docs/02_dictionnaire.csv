@@ -1,0 +1,9 @@
+variable,nom_original,role,type,unite,disponibilite
+id,No,identifiant,entier,-,non utilisé
+date,X1 transaction date,X (date),réel,année décimale,à la transaction
+age,X2 house age,X,réel,années,à la transaction
+distance_mrt,X3 distance to the nearest MRT station,X,réel,mètres,à la transaction
+nb_superettes,X4 number of convenience stores,X,entier,nombre,à la transaction
+latitude,X5 latitude,X et groupe,réel,degrés,à la transaction
+longitude,X6 longitude,X et groupe,réel,degrés,à la transaction
+prix,Y house price of unit area,y (cible),réel,10 000 TWD par ping,après la transaction

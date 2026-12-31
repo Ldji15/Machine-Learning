@@ -1,0 +1,25 @@
+{
+  "modele": "Polynôme 2 + Ridge (Grid)",
+  "date": "2026-12-30",
+  "graine": 42,
+  "entrees": [
+    "date",
+    "age",
+    "distance_mrt",
+    "nb_superettes",
+    "latitude",
+    "longitude"
+  ],
+  "cible": "prix (10 000 TWD par ping)",
+  "metrique": "MAE",
+  "MAE_test": 6.891,
+  "demi_largeur_intervalle_90": null,
+  "sha256_donnees": "597d72fcc6c0539e6035a033ddb387db48fff3fb1f3c98fee31fe081c64a9059",
+  "versions": {
+    "python": "3.14.6",
+    "scikit-learn": "1.9.0",
+    "pandas": "3.0.3",
+    "numpy": "2.4.6"
+  },
+  "limites": "Valable uniquement pour Xindian et la période des données. Pas d'interprétation causale."
+}

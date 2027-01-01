@@ -33,7 +33,8 @@ Modèle retenu : forêt aléatoire, sans `PageValues`.
 - `docs/` : cadrage, dictionnaire, audit, conditions pour le temps réel
 - `models/` : modèle enregistré et sa fiche
 - `outputs/` : partitions, scores, prédictions, figures
-- `outputs/` : rapport et présentation
+- `rapport/` : rapport et présentation
+  
 
 ## Limites
 Classification rétrospective : elle ne prouve pas qu'on peut prédire avant l'achat. Aucune causalité.

@@ -1,0 +1,19 @@
+variable,role,type,unite,modalites,disponibilite
+Administrative,X navigation,numérique,nombre de pages,27,fin de session
+Administrative_Duration,X navigation,numérique,secondes,3335,fin de session
+Informational,X navigation,numérique,nombre de pages,17,fin de session
+Informational_Duration,X navigation,numérique,secondes,1258,fin de session
+ProductRelated,X navigation,numérique,nombre de pages,311,fin de session
+ProductRelated_Duration,X navigation,numérique,secondes,9551,fin de session
+BounceRates,X taux,numérique,taux,1872,"agrégat, calcul incertain"
+ExitRates,X taux,numérique,taux,4777,"agrégat, calcul incertain"
+PageValues,exclue (fuite possible),numérique,-,2704,liée aux transactions
+SpecialDay,X contexte,numérique,-,6,début de session (présumé)
+Month,X contexte,nominale (code),-,10,début de session (présumé)
+OperatingSystems,X contexte,nominale (code),-,8,début de session (présumé)
+Browser,X contexte,nominale (code),-,13,début de session (présumé)
+Region,X contexte,nominale (code),-,9,début de session (présumé)
+TrafficType,X contexte,nominale (code),-,20,début de session (présumé)
+VisitorType,X contexte,nominale (code),-,3,début de session (présumé)
+Weekend,X contexte,binaire,-,2,début de session (présumé)
+Revenue,y (cible),binaire,-,2,après la session

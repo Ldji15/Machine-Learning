@@ -1,0 +1,37 @@
+{
+  "modele": "Forêt aléatoire",
+  "calibration": "sans calibration",
+  "seuil": 0.3290258555553826,
+  "regle": "achat probable si probabilité >= seuil",
+  "entrees": [
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend",
+    "SpecialDay",
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates"
+  ],
+  "cible": "Revenue (1 = achat)",
+  "metrique": "AP",
+  "AP_test": 0.3633,
+  "graine": 42,
+  "sha256_donnees": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "date": "2027-01-01",
+  "versions": {
+    "python": "3.14.6",
+    "scikit-learn": "1.9.0",
+    "pandas": "3.0.3",
+    "numpy": "2.4.6"
+  },
+  "limites": "Classification rétrospective : ne prouve pas qu'on peut prédire avant l'achat. Pas de causalité."
+}
